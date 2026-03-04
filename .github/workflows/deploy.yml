@@ -58,7 +58,7 @@ jobs:
           JAR_PATH=$(ls backend/novel/build/libs/*.jar | grep -v -- '-plain\.jar' | head -n 1)
           if [ -z "$JAR_PATH" ]; then
             echo "No runnable jar found in novels/backend/build/libs"
-            ls -al backend/novels/build/libs || true
+            ls -al backend/novel/build/libs || true
             exit 1
           fi
 
