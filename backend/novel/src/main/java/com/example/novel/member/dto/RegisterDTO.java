@@ -1,0 +1,34 @@
+package com.example.novel.member.dto;
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+import lombok.ToString;
+
+@Builder
+@AllArgsConstructor
+@NoArgsConstructor
+@ToString
+@Setter
+@Getter
+public class RegisterDTO {
+
+    // 회원가입용
+    // member entity 정보 + 인증정보
+    @Email(message = "이메일 확인")
+    @NotBlank(message = "필수입력요소")
+    private String email;
+
+    @NotBlank(message = "필수입력요소")
+    private String password;
+
+    @NotBlank(message = "필수입력요소")
+    private String nickname;
+
+    private boolean fromSocial;
+
+}
