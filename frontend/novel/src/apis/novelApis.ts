@@ -4,7 +4,7 @@ import axios from 'axios';
 import type { Novel, NovelPut, PageRequestDTO } from '../types/book';
 import jwtAxios from '../utils/jwtUtil';
 
-export const API_SERVER_HOST = 'http://localhost:8080/api/novels';
+export const API_SERVER_HOST = '/api/novels';
 
 // 전체 목록 조회
 export const getList = async (pageParam: PageRequestDTO) => {
